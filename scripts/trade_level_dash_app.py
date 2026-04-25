@@ -95,7 +95,7 @@ app.layout = html.Div(
             [
                 dcc.Input(
                     id="search",
-                    type="search",
+                    type="text",
                     placeholder="Search trade name, pair, or trade ID...",
                 ),
                 dcc.Checklist(
