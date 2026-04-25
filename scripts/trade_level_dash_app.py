@@ -97,7 +97,6 @@ app.layout = html.Div(
                     id="search",
                     type="search",
                     placeholder="Search trade name, pair, or trade ID...",
-                    debounce=True,
                 ),
                 dcc.Checklist(
                     id="micro-only",
